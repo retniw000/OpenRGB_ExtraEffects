@@ -13,6 +13,7 @@
 #include <QGroupBox>
 #include <QHBoxLayout>
 #include <QLabel>
+#include <QLineEdit>
 #include <QListWidget>
 #include <QPushButton>
 #include <QScrollArea>
@@ -81,6 +82,10 @@ void ExtraEffectsWidget::buildUi()
     \*-----------------------------------------------------*/
     QGroupBox*   fxBox    = new QGroupBox("Effects", this);
     QVBoxLayout* fxLayout = new QVBoxLayout(fxBox);
+    QLineEdit*   search   = new QLineEdit(fxBox);
+    search->setPlaceholderText(QString("Search %1 effects...").arg((int)xfx::registry().size()));
+    search->setClearButtonEnabled(true);
+    fxLayout->addWidget(search);
     effectList            = new QListWidget(fxBox);
     for(const xfx::EffectInfo& info : xfx::registry())
     {
@@ -94,6 +99,16 @@ void ExtraEffectsWidget::buildUi()
     fxLayout->addWidget(descLabel);
 
     connect(effectList, &QListWidget::currentRowChanged, this, &ExtraEffectsWidget::onEffectSelected);
+    connect(search, &QLineEdit::textChanged, this, [this](const QString& text)
+    {
+        for(int i = 0; i < effectList->count(); i++)
+        {
+            QListWidgetItem* item = effectList->item(i);
+            QString desc = QString::fromStdString(xfx::registry()[i].description);
+            bool match = text.isEmpty() || item->text().contains(text, Qt::CaseInsensitive) || desc.contains(text, Qt::CaseInsensitive);
+            item->setHidden(!match);
+        }
+    });
 
     /*-----------------------------------------------------*\
     | Global settings                                       |

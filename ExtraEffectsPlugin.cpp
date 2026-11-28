@@ -57,8 +57,7 @@ OpenRGBPluginInfo ExtraEffectsPlugin::GetPluginInfo()
 {
     OpenRGBPluginInfo info;
     info.Name            = "Extra Effects";
-    info.Description     = "Nine extra lighting effects: Aurora Borealis, Candle Flicker, Ocean Waves, Ripple, "
-                           "Bouncing Balls, Meteor Shower, Matrix Code Rain, Heartbeat and Police Strobe";
+    info.Description     = "49 extra lighting effects with per-effect options";
     info.Version         = EXTRA_EFFECTS_VERSION;
     info.Commit          = "";
     info.URL             = "";

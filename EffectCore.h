@@ -221,6 +221,10 @@ struct EffectInfo
 };
 
 const std::vector<EffectInfo>&  registry();
+void                            registerPackA(std::vector<EffectInfo>& list);
+void                            registerPackB(std::vector<EffectInfo>& list);
+void                            registerPackC(std::vector<EffectInfo>& list);
+void                            registerPackD(std::vector<EffectInfo>& list);
 int                             findEffect(const std::string& id);
 ParamValues                     defaultParams(const EffectInfo& info);
 
