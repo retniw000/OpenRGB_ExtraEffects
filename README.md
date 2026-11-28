@@ -1,6 +1,8 @@
 # OpenRGB Extra Effects Plugin
 
-Nine software lighting effects for OpenRGB, in one plugin with its own **Extra Effects** tab:
+49 software lighting effects for OpenRGB, in one plugin with its own **Extra Effects** tab (with a search box).
+
+### Original 9
 
 | Effect | What it does | Options |
 |---|---|---|
@@ -13,6 +15,24 @@ Nine software lighting effects for OpenRGB, in one plugin with its own **Extra E
 | Matrix Code Rain | Falling green streaks with bright heads | rain/head color, density, tail length, glitch |
 | Heartbeat | Lub-dub pulse, optional spread from center | BPM (40–180), colors, second beat, spread |
 | Police Strobe | Red/blue strobe bursts | 2 colors, halves/whole/quadrants, flashes, white burst |
+
+### 40 more
+
+| | | | |
+|---|---|---|---|
+| Fire | Lava Lamp | Plasma | Game of Life |
+| Fireworks | Snowfall | Fairy Lights | Rainbow Vortex |
+| Thunderstorm | Larson Scanner | Theater Chase | Rainbow Rings |
+| Glitter | Confetti | DNA Helix | Block Stack (Tetris-style) |
+| Snake (plays itself) | Pong (AI vs AI) | Fake Equalizer | Radar Sweep |
+| Color Wipe | Gradient Scroll | Kaleidoscope | Noise Clouds |
+| Fireflies | Lighthouse | Strobe | Candy Cane |
+| Interference | Embers | Waterfall | Checkerboard |
+| Pixel Dissolve | Loading Bar | Thermal | Pendulum Wave |
+| Galaxy Swirl | Christmas Lights | Glitch | Neon Sign |
+
+Each has its own options (colors, density, palettes, modes...). Strobe flashes quickly; keep that in mind if
+anyone around is sensitive to flashing light.
 
 Global controls: device checklist, Start/Stop, speed (0.25x–4x), brightness, frame rate (5–60 fps),
 reverse LED strips, start automatically with OpenRGB. Settings are saved automatically, and the

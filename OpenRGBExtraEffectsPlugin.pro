@@ -23,15 +23,22 @@ INCLUDEPATH +=                                  \
 
 HEADERS +=                                      \
     $$SRCDIR/EffectCore.h                       \
+    $$SRCDIR/EffectUtil.h                       \
     $$SRCDIR/EffectEngine.h                     \
     $$SRCDIR/ExtraEffectsPlugin.h               \
     $$SRCDIR/ExtraEffectsWidget.h
 
 SOURCES +=                                      \
     $$SRCDIR/Effects.cpp                        \
+    $$SRCDIR/EffectsPackA.cpp                   \
+    $$SRCDIR/EffectsPackB.cpp                   \
+    $$SRCDIR/EffectsPackC.cpp                   \
+    $$SRCDIR/EffectsPackD.cpp                   \
     $$SRCDIR/EffectEngine.cpp                   \
     $$SRCDIR/ExtraEffectsPlugin.cpp             \
     $$SRCDIR/ExtraEffectsWidget.cpp
+
+DISTFILES += $$SRCDIR/ExtraEffectsPlugin.json
 
 win32 {
     DEFINES         += NOMINMAX _USE_MATH_DEFINES WIN32_LEAN_AND_MEAN

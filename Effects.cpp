@@ -874,6 +874,11 @@ const std::vector<EffectInfo>& registry()
             list.push_back(e);
         }
 
+        registerPackA(list);
+        registerPackB(list);
+        registerPackC(list);
+        registerPackD(list);
+
         return list;
     }();
 

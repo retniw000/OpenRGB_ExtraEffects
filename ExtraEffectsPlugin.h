@@ -18,7 +18,7 @@
 #include "EffectEngine.h"
 
 #define EXTRA_EFFECTS_SETTINGS_KEY  "ExtraEffectsPlugin"
-#define EXTRA_EFFECTS_VERSION       "1.0.0"
+#define EXTRA_EFFECTS_VERSION       "2.0.0"
 
 class ExtraEffectsPlugin : public QObject, public OpenRGBPluginInterface
 {

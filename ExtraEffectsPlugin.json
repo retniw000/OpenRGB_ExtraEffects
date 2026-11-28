@@ -2,10 +2,10 @@
     "Id" : "org.openrgb.extraeffectsplugin",
     "Name" : "Extra Effects",
     "VendorId" : "retniw000",
-    "Version" : "1.0.0",
-    "VersionStr" : "1.0.0",
+    "Version" : "2.0.0",
+    "VersionStr" : "2.0.0",
     "Url" : "https://github.com/retniw000/OpenRGB_ExtraEffects",
     "Commit" : "",
-    "Description" : "Nine extra lighting effects",
+    "Description" : "49 extra lighting effects",
     "OpenRGBPluginAPIVersion" : 5
 }
